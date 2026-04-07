@@ -1,5 +1,5 @@
 ---
-# Title: # example-repo
+# Title: example-repo
 ---
 
 ## Description of the purpose of the project.
